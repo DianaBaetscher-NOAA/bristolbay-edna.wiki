@@ -89,5 +89,21 @@ From the `csv_outputs `directory, run the following:
     sscinames staxids"
 
 
+Error:
+(cutadaptenv) [diana.baetscher@akc0ss-vu-134 csv_outputs]$ blastn -db nt -query bristolbay_ASV_seqtab_nochim.csv -perc_identity 98 -qcov_hsp_perc 100 -num_threads 10 -out bristolbay_Cytb_blastn.out -outfmt "6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore sscinames staxids"
+(cutadaptenv) [diana.baetscher@akc0ss-vu-134 csv_outputs]$ timed out waiting for input: auto-logout
+
+I have now created empty blast files 2x. It's possible that the sequence data are trash. 
+
+Let's look at just the R1 sequences.
+
+Test blast the R1 ASV outputs:
+
+ R1bristolbay_ASV_seqtab_nochim.csv
+
+Also an empty file.
+
+manually looking at the ASVs in nucleotide blast online = low % query coverage (~35%) and matches to off-target sequence.
+
 ## Taxonkit
 
