@@ -13,17 +13,16 @@ I'll run the blast results through taxonkit to complete the taxonomy:
 
 ### Taxonkit
 
-# activate conda env
+activate conda env
 
     [diana.baetscher@akc0ss-vu-134 data]$ conda activate cutadaptenv
     (cutadaptenv) [diana.baetscher@akc0ss-vu-134 data]$ which taxonkit
     ~/.conda/envs/cutadaptenv/bin/taxonkit
 
 
-# run taxonkit
-# and then limit the number of lineage names
+run taxonkit and then limit the number of lineage names
 
-(cutadaptenv) [diana.baetscher@akc0ss-vu-134 csv_outputs]$ cat bristolbay2022_Wes_ASVs.out | taxonkit lineage -c -i 14 > bristolbay2022_taxonomy.out
+    (cutadaptenv) [diana.baetscher@akc0ss-vu-134 csv_outputs]$ cat bristolbay2022_Wes_ASVs.out | taxonkit lineage -c -i 14 > bristolbay2022_taxonomy.out
 
 22:57:59.086 [WARN] taxid 2978582 not found
 22:57:59.088 [WARN] taxid 2978582 not found
